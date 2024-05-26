@@ -18,8 +18,6 @@ description: Home Page
 
 **官网：**[**https://arislauncher.com**](https://arislauncher.com)
 
-**博客：**[**https://blog.arislauncher.cn**](https://blog.arislauncher.cn)
-
 **社交媒体：**[**微博**](https://weibo.com/arislauncher) **/** [**哔哩哔哩**](https://space.bilibili.com/12574988) **/** [**Github**](https://github.com/ArisLauncher) **/** [**Instagram**](https://www.instagram.com/arislauncher/) **/** [**X (Twitter)**](https://x.com/arislauncher)
 
 **官方QQ群①：653617792（**[**点我加入**](https://jq.qq.com/?\_wv=1027\&k=5PzHEft)**）**
@@ -31,6 +29,8 @@ description: Home Page
 ### 提交工单
 
 {% embed url="https://url.mods.ren/9" %}
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td></td><td><a href="https://url.mods.ren/9"><strong>邮箱用户迁移</strong></a></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>
 
 ### **目前已上架应用市场**
 
