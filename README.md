@@ -30,8 +30,6 @@ description: Home Page
 
 {% embed url="https://url.mods.ren/9" %}
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td></td><td><a href="https://url.mods.ren/9"><strong>邮箱用户迁移</strong></a></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>
-
 ### **目前已上架应用市场**
 
 | APP商店       | 链接                                                                    |
