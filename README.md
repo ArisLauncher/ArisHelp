@@ -4,12 +4,12 @@ description: Home Page
 
 # 首页
 
-{% hint style="success" %}
-本文档由仅为了帮助您快速掌握Aris并且得知它的全部功能。
-{% endhint %}
-
 {% hint style="warning" %}
 Aris终端桌面已永久停更，相关服务器均已下线，您仍可使用离线功能，但无法使用登录、下载等功能。
+{% endhint %}
+
+{% hint style="success" %}
+本文档由仅为了帮助您快速掌握Aris并且得知它的全部功能。
 {% endhint %}
 
 <div align="left"><img src=".gitbook/assets/256 (1).webp" alt="Aris Launcher"></div>
