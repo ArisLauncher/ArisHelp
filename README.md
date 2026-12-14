@@ -16,7 +16,7 @@ description: Home Page
 
 **社交媒体：**[**微博**](https://weibo.com/arislauncher) **/** [**哔哩哔哩**](https://space.bilibili.com/12574988) **/** [**Github**](https://github.com/ArisLauncher) **/** [**Instagram**](https://www.instagram.com/arislauncher/) **/** [**X (Twitter)**](https://x.com/arislauncher)
 
-**官方QQ群①：653617792（**[**点我加入**](https://jq.qq.com/?_wv=1027\&k=5PzHEft)**）**
+**官方QQ群①：653617792（本群已满）**
 
 **官方QQ群②：942885582（**[**点我加入**](https://jq.qq.com/?_wv=1027\&k=57nC2eo)**）**
 
@@ -28,9 +28,10 @@ description: Home Page
 
 ### **目前已上架应用市场**
 
-| APP商店       | 链接                                                                |
-| ----------- | ----------------------------------------------------------------- |
-| Google Play | [前往下载](https://play.google.com/store/apps/details?id=com.ss.aris) |
-| 酷安网（已下架）    | [前往下载](https://www.coolapk.com/apk/shinado.indi.piping)           |
-| 豌豆荚（已下架）    | [前往下载](https://www.wandoujia.com/apps/7423300)                    |
-| PP助手（已下架）   | [前往下载](https://wap.pp.cn/app_z5Dgcx5cxNcxe/)                      |
+| APP商店            | 链接                                                                |
+| ---------------- | ----------------------------------------------------------------- |
+| 官方网站             | [前往下载](https://arislauncher.com/zh-cn/download.html)              |
+| Google Play（已下架） | [前往下载](https://play.google.com/store/apps/details?id=com.ss.aris) |
+| 酷安网（已下架）         | [前往下载](https://www.coolapk.com/apk/shinado.indi.piping)           |
+| 豌豆荚（已下架）         | [前往下载](https://www.wandoujia.com/apps/7423300)                    |
+| PP助手（已下架）        | [前往下载](https://wap.pp.cn/app_z5Dgcx5cxNcxe/)                      |
