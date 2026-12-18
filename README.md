@@ -24,7 +24,7 @@ description: Home Page
 
 **Telegram：**[**加入群组**](https://t.me/ArisLauncher_chat)
 
-**更新日志：**[**QQ频道**](https://pd.qq.com/g/ArisLauncher?tab=1\&keyword=aris\&subc=747071840) **/** [**Releases**](https://github.com/ArisLauncher/ArisLauncher/releases)
+**更新日志：**[**QQ频道**](https://pd.qq.com/g/ArisLauncher?subc=747071840) **/** [**Releases**](https://github.com/ArisLauncher/ArisLauncher/releases)
 
 ### 提交工单
 
