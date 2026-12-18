@@ -20,7 +20,11 @@ description: Home Page
 
 **官方QQ群②：942885582（**[**点我加入**](https://jq.qq.com/?_wv=1027\&k=57nC2eo)**）**
 
+**QQ频道：**[**加入频道**](https://pd.qq.com/g/ArisLauncher)
+
 **Telegram：**[**加入群组**](https://t.me/ArisLauncher_chat)
+
+**更新日志：**[**QQ频道**](https://pd.qq.com/g/ArisLauncher?tab=1\&keyword=aris\&subc=747071840) **/** [**Releases**](https://github.com/ArisLauncher/ArisLauncher/releases)
 
 ### 提交工单
 
