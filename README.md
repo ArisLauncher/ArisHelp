@@ -26,9 +26,7 @@ description: Home Page
 
 **更新日志：**[**QQ频道**](https://pd.qq.com/g/ArisLauncher?subc=747071840) **/** [**Releases**](https://github.com/ArisLauncher/ArisLauncher/releases)
 
-### 提交工单
 
-{% embed url="https://url.mods.ren/9" %}
 
 ### **目前已上架应用市场**
 
