@@ -8,7 +8,7 @@ description: Home Page
 本文档由仅为了帮助您快速掌握Aris并且得知它的全部功能。
 {% endhint %}
 
-<div align="left"><img src=".gitbook/assets/256 (1).webp" alt="Aris Launcher"></div>
+<div align="left"><img src=".gitbook/assets/256 (1).webp" alt="Aris Launcher" width="192"></div>
 
 **酷安：** [**shinado**](coolmarket://u/427673) **/** [**七狗子**](coolmarket://u/520656)
 
@@ -28,9 +28,9 @@ description: Home Page
 
 **更新日志：**[**QQ频道**](https://pd.qq.com/g/ArisLauncher?subc=747071840) **/** [**Github**](https://github.com/ArisLauncher/ArisLauncher/releases) **/** [**Gitee**](https://gitee.com/ArisLauncher/ArisLauncher/releases)
 
+***
 
-
-### **目前已上架应用市场**
+#### **目前已上架应用市场**
 
 | APP商店            | 链接                                                                |
 | ---------------- | ----------------------------------------------------------------- |
