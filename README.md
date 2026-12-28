@@ -14,6 +14,8 @@ description: Home Page
 
 **官网：**[**https://arislauncher.com**](https://arislauncher.com)
 
+**博客：**[**https://blog.arislauncher**](https://blog.arislauncher.cn)
+
 **社交媒体：**[**微博**](https://weibo.com/arislauncher) **/** [**哔哩哔哩**](https://space.bilibili.com/12574988) **/** [**Github**](https://github.com/ArisLauncher) **/** [**Instagram**](https://www.instagram.com/arislauncher/) **/** [**X (Twitter)**](https://x.com/arislauncher)
 
 **官方QQ群①：653617792（本群已满）**
