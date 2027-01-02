@@ -1,3 +1,7 @@
+---
+description: 想在桌面上直接使用搜索引擎吗？我教你
+---
+
 # 即时搜索
 
 {% hint style="success" %}
@@ -32,12 +36,6 @@ https://m.baidu.com/s?word=
 
 ```
 https://www.google.com/search?q=
-```
-
-#### 无追搜索
-
-```
-https://www.wuzhuiso.com/s?q=
 ```
 
 #### 360搜索

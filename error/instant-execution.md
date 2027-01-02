@@ -4,7 +4,7 @@ description: 想在桌面上直接使用搜索引擎吗？我教你
 
 # 即时执行
 
-{% hint style="warning" %}
+{% hint style="info" %}
 已升级为 [**即时搜索**](../guide/so.md)
 {% endhint %}
 
